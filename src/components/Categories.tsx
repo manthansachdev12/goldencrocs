@@ -5,25 +5,25 @@ const categories = [
   { 
     name: "Oversized", 
     count: "1.2k+ Items", 
-    image: "src/oversized.webp", 
+    image: "/images/oversized.webp", 
     accent: "from-blue-600/30" 
   },
   { 
     name: "Polos", 
     count: "850+ Items", 
-    image: "src/polos.webp", 
+    image: "/images/polos.webp", 
     accent: "from-purple-600/30" 
   },
   { 
     name: "Sportwear", 
     count: "400+ Items", 
-    image: "src/sportwear.webp", 
+    image: "/images/sportwear.webp", 
     accent: "from-pink-600/30" 
   },
   { 
     name: "Biowash", 
     count: "2.1k+ Items", 
-    image: "src/biowash.webp", 
+    image: "/images/biowash.webp", 
     accent: "from-orange-600/30" 
   },
 ];

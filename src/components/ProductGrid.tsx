@@ -4,20 +4,20 @@ import { motion } from "framer-motion";
 
 const products = [
   // Original 4 (Enhanced with Images)
-  { id: 1, name: "Order of the Unseen", price: 1199, oldPrice: 1299, rating: 4.8, match: 98, img: "src/stillness.webp", stock: "Low Stock" },
-  { id: 2, name: "Harmony", price: 999, oldPrice: 1099, rating: 4.9, match: 95, img: "src/harmony.webp", stock: "Fast Seller" },
-  { id: 3, name: "Greek God", price: 899, oldPrice: 949, rating: 4.7, match: 92, img: "src/greekgod.webp", stock: null },
-  { id: 4, name: "Peace over Pain", price: 299, oldPrice: 349, rating: 4.6, match: 88, img: "src/peace.webp", stock: "Best Value" },
+  { id: 1, name: "Order of the Unseen", price: 599, oldPrice: 1299, rating: 4.8, match: 98, img: "/images/stillness.webp", stock: "Low Stock" },
+  { id: 2, name: "Harmony", price: 499, oldPrice: 1099, rating: 4.9, match: 95, img: "/images/harmony.webp", stock: "Fast Seller" },
+  { id: 3, name: "Greek God", price: 499, oldPrice: 949, rating: 4.7, match: 92, img: "/images/greekgod.webp", stock: null },
+  { id: 4, name: "Peace over Pain", price: 399, oldPrice: 699, rating: 4.6, match: 88, img: "/images/peace.webp", stock: "Best Value" },
   
   // 20 New Products
-  { id: 5, name: "Vintage", price: 799, oldPrice: 849, rating: 4.9, match: 97, img: "src/vintage.webp", stock: "New" },
-  { id: 6, name: "PeaceOver", price: 1099, oldPrice: 1199, rating: 4.8, match: 94, img: "src/peaceover.webp", stock: null },
-  { id: 7, name: "Zero Fear - Rise", price: 759, oldPrice: 799, rating: 4.7, match: 91, img: "src/ZeroFearRise.webp", stock: "Limited" },
-  { id: 8, name: "Ruined hope", price: 2299, oldPrice: 2499, rating: 4.9, match: 89, img: "src/Ruined.webp", stock: null },
-  { id: 9, name: "Wrath - The Curse Within", price: 759, oldPrice: 799, rating: 4.7, match: 91, img: "src/wrath.webp", stock: "Limited" },
-  { id: 10, name: "Street Rebellion", price: 2299, oldPrice: 2499, rating: 4.9, match: 89, img: "src/streetrebellion.webp", stock: null },
-  { id: 11, name: "Forceful Move", price: 759, oldPrice: 799, rating: 4.7, match: 91, img: "src/forceful.webp", stock: "Limited" },
-  { id: 12, name: "Decision", price: 2299, oldPrice: 2499, rating: 4.9, match: 89, img: "src/decisioncloseupM.jpg", stock: null },
+  { id: 5, name: "Vintage", price: 399, oldPrice: 849, rating: 4.9, match: 97, img: "/images/vintage.webp", stock: "New" },
+  { id: 6, name: "PeaceOver", price: 299, oldPrice: 599, rating: 4.8, match: 94, img: "/images/peaceover.webp", stock: null },
+  { id: 7, name: "Zero Fear - Rise", price: 399, oldPrice: 799, rating: 4.7, match: 91, img: "/images/ZeroFearRise.webp", stock: "Limited" },
+  { id: 8, name: "Ruined hope", price: 599, oldPrice: 999, rating: 4.9, match: 89, img: "/images/Ruined.webp", stock: null },
+  { id: 9, name: "Wrath - The Curse Within", price: 499, oldPrice: 799, rating: 4.7, match: 91, img: "/images/wrath.webp", stock: "Limited" },
+  { id: 10, name: "Street Rebellion", price: 499, oldPrice: 899, rating: 4.9, match: 89, img: "/images/streetrebellion.webp", stock: null },
+  { id: 11, name: "Forceful Move", price: 399, oldPrice: 799, rating: 4.7, match: 91, img: "/images/forceful.webp", stock: "Limited" },
+  { id: 12, name: "Decision", price: 399, oldPrice: 799, rating: 4.9, match: 89, img: "/images/decisioncloseupM.jpg", stock: null },
   
   ];
 
@@ -119,10 +119,10 @@ export default function ProductGrid() {
                 <div className="mt-auto flex items-end justify-between">
                   <div>
                     <span className="block text-[10px] text-slate-400 font-bold line-through tracking-tighter mb-0.5">
-                       MSRP ${p.oldPrice}
+                       MSRP ₹{p.oldPrice}
                     </span>
                     <span className="text-3xl font-black text-slate-900 tracking-tighter">
-                      ${p.price}
+                      ₹{p.price}
                     </span>
                   </div>
 

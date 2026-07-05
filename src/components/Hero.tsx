@@ -67,7 +67,7 @@ export default function Hero() {
           {/* Quick Stats */}
           <div className="mt-16 flex gap-10">
             <div>
-              <p className="text-3xl font-black text-slate-900">50k+</p>
+              <p className="text-3xl font-black text-slate-900">50+</p>
               <p className="text-xs font-bold text-slate-400 uppercase tracking-widest mt-1">Products</p>
             </div>
             <div className="w-[1px] h-12 bg-slate-200" />
@@ -93,7 +93,7 @@ export default function Hero() {
             <div className="w-full h-full bg-white/40 backdrop-blur-md rounded-[4rem] shadow-[0_32px_64px_-16px_rgba(0,0,0,0.1)] border border-white/60 p-8 relative overflow-visible">
               <div className="w-full h-full bg-gradient-to-br from-slate-50 to-amber-50/30 rounded-[3rem] overflow-hidden flex items-center justify-center relative">
                  <img 
-                   src="src/logogolden.png" 
+                   src="/images/logogolden.png" 
                    alt="Featured Product" 
                    className="w-[85%] h-[85%] object-contain drop-shadow-[0_45px_45px_rgba(0,0,0,0.15)] z-10 transition-transform duration-700 hover:scale-105 cursor-pointer"
                  />
